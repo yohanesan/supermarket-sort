@@ -1,0 +1,104 @@
+{
+  "title": "周末盘点",
+  "freeSlots": 5,
+  "extraSlots": 2,
+  "goals": [
+    {
+      "category": "stationery",
+      "title": "文具",
+      "need": 7,
+      "next": [
+        {
+          "category": "other",
+          "title": "日杂",
+          "need": 6
+        },
+        {
+          "category": "candy",
+          "title": "糖果",
+          "need": 6
+        }
+      ]
+    },
+    {
+      "category": "drink",
+      "title": "饮料",
+      "need": 7,
+      "next": [
+        {
+          "category": "toy",
+          "title": "玩具",
+          "need": 8
+        },
+        {
+          "category": "frozen",
+          "title": "雪糕",
+          "need": 7
+        },
+        {
+          "category": "snack",
+          "title": "包装零食",
+          "need": 7
+        }
+      ]
+    },
+    {
+      "category": "candy",
+      "title": "糖果",
+      "need": 6,
+      "locked": true,
+      "early": true
+    }
+  ],
+  "items": [
+    {"id": "snack4", "kind": "chips", "category": "snack", "variant": 0, "x": 592, "y": 745, "size": 148, "angle": 23, "blockedBy": ["drink3", "candy3", "frozen4", "toy3"]},
+    {"id": "snack1", "kind": "chips", "category": "snack", "variant": 3, "x": 120, "y": 610, "size": 163, "angle": -31, "blockedBy": ["toy2", "stationery2", "stationery1", "toy1"], "retro": "spicy_konjac"},
+    {"id": "other4", "kind": "soap", "category": "other", "variant": 2, "x": 210, "y": 760, "size": 158, "angle": 61, "blockedBy": ["toy2", "toy4", "snack5"], "retro": "clam_balm"},
+    {"id": "frozen5", "kind": "ice_pop", "category": "frozen", "variant": 1, "x": 448, "y": 937, "size": 140, "angle": 23, "blockedBy": ["toy5"]},
+    {"id": "toy3", "kind": "toy_car", "category": "toy", "variant": 3, "x": 543, "y": 681, "size": 144, "angle": 33, "blockedBy": ["stationery3", "other1", "drink3", "frozen4"], "retro": "windup_frog"},
+    {"id": "frozen4", "kind": "ice_pop", "category": "frozen", "variant": 2, "x": 601, "y": 713, "size": 150, "angle": -5, "blockedBy": ["drink3", "candy3"], "retro": "mung_pop"},
+    {"id": "candy5", "kind": "candy", "category": "candy", "variant": 3, "x": 525, "y": 896, "size": 155, "angle": 44, "blockedBy": ["snack7", "toy6"]},
+    {"id": "drink2", "kind": "soda_can", "category": "drink", "variant": 2, "x": 606, "y": 529, "size": 174, "angle": -31, "blockedBy": ["other1", "drink1", "drink3"], "retro": "mixed_juice"},
+    {"id": "snack2", "kind": "chips", "category": "snack", "variant": 0, "x": 264, "y": 592, "size": 161, "angle": -13, "blockedBy": ["toy2", "stationery2", "frozen3", "frozen1", "candy1", "snack3"], "retro": "roasted_seaweed"},
+    {"id": "snack6", "kind": "chips", "category": "snack", "variant": 1, "x": 173, "y": 956, "size": 142, "angle": 15, "blockedBy": ["snack5", "drink7", "other6"], "retro": "fig_shreds"},
+    {"id": "frozen2", "kind": "ice_pop", "category": "frozen", "variant": 2, "x": 467, "y": 605, "size": 166, "angle": -5, "blockedBy": ["stationery3"]},
+    {"id": "candy3", "kind": "candy", "category": "candy", "variant": 0, "x": 519, "y": 785, "size": 131, "angle": 15, "blockedBy": ["stationery4", "toy5"]},
+    {"id": "candy6", "kind": "candy", "category": "candy", "variant": 0, "x": 96, "y": 1059, "size": 144, "angle": 61, "blockedBy": ["other6"], "retro": "lollipop"},
+    {"id": "other6", "kind": "soap", "category": "other", "variant": 1, "x": 96, "y": 966, "size": 160, "angle": 33, "blockedBy": ["drink7"]},
+    {"id": "toy1", "kind": "toy_car", "category": "toy", "variant": 5, "x": 89, "y": 688, "size": 151, "angle": 7, "blockedBy": ["other3"]},
+    {"id": "drink3", "kind": "soda_can", "category": "drink", "variant": 5, "x": 615, "y": 618, "size": 149, "angle": -24, "blockedBy": ["other1"], "retro": "orange_glass_soda"},
+    {"id": "stationery6", "kind": "spiral_notebook", "category": "stationery", "variant": 3, "x": 650, "y": 953, "size": 153, "angle": 7, "blockedBy": ["snack7"], "retro": "eraser"},
+    {"id": "other3", "kind": "soap", "category": "other", "variant": 5, "x": 95, "y": 761, "size": 164, "angle": 44, "blockedBy": ["stationery5"], "retro": "enamel_mug"},
+    {"id": "toy6", "kind": "toy_car", "category": "toy", "variant": 4, "x": 611, "y": 856, "size": 165, "angle": -5, "blockedBy": []},
+    {"id": "stationery5", "kind": "spiral_notebook", "category": "stationery", "variant": 1, "x": 88, "y": 838, "size": 140, "angle": 33, "blockedBy": [], "retro": "pencil_case"},
+    {"id": "candy4", "kind": "candy", "category": "candy", "variant": 1, "x": 283, "y": 862, "size": 135, "angle": 23, "blockedBy": ["drink4", "other5", "toy4", "drink6"], "retro": "candy_tin"},
+    {"id": "drink5", "kind": "soda_can", "category": "drink", "variant": 2, "x": 287, "y": 978, "size": 173, "angle": 33, "blockedBy": ["frozen6", "toy7", "drink6"], "retro": "milk_drink"},
+    {"id": "drink1", "kind": "soda_can", "category": "drink", "variant": 1, "x": 515, "y": 499, "size": 164, "angle": 61, "blockedBy": ["other1"], "retro": "cocoa_malt_drink"},
+    {"id": "drink6", "kind": "soda_can", "category": "drink", "variant": 2, "x": 342, "y": 932, "size": 141, "angle": -5, "blockedBy": ["frozen6", "other5"]},
+    {"id": "toy7", "kind": "toy_car", "category": "toy", "variant": 4, "x": 261, "y": 1063, "size": 142, "angle": 23, "blockedBy": ["frozen6"]},
+    {"id": "drink7", "kind": "soda_can", "category": "drink", "variant": 5, "x": 163, "y": 1031, "size": 150, "angle": 7, "blockedBy": [], "retro": "coconut_drink"},
+    {"id": "toy8", "kind": "toy_car", "category": "toy", "variant": 2, "x": 566, "y": 1049, "size": 161, "angle": 7, "blockedBy": ["stationery7", "snack7"]},
+    {"id": "snack3", "kind": "chips", "category": "snack", "variant": 0, "x": 359, "y": 568, "size": 134, "angle": 33, "blockedBy": ["candy2", "frozen1", "other2"], "retro": "butter_bread"},
+    {"id": "other1", "kind": "soap", "category": "other", "variant": 2, "x": 562, "y": 593, "size": 146, "angle": 61, "blockedBy": ["stationery3"]},
+    {"id": "snack7", "kind": "chips", "category": "snack", "variant": 1, "x": 555, "y": 981, "size": 162, "angle": -5, "blockedBy": [], "retro": "hawthorn_roll"},
+    {"id": "snack5", "kind": "chips", "category": "snack", "variant": 0, "x": 173, "y": 850, "size": 175, "angle": -5, "blockedBy": [], "retro": "chip_tube"},
+    {"id": "stationery7", "kind": "spiral_notebook", "category": "stationery", "variant": 4, "x": 644, "y": 1068, "size": 148, "angle": -64, "blockedBy": []},
+    {"id": "other2", "kind": "soap", "category": "other", "variant": 4, "x": 370, "y": 680, "size": 149, "angle": -64, "blockedBy": ["stationery3", "frozen3"]},
+    {"id": "frozen7", "kind": "ice_pop", "category": "frozen", "variant": 5, "x": 469, "y": 1082, "size": 145, "angle": 44, "blockedBy": []},
+    {"id": "candy1", "kind": "candy", "category": "candy", "variant": 4, "x": 229, "y": 500, "size": 144, "angle": 33, "blockedBy": ["stationery1"]},
+    {"id": "frozen1", "kind": "ice_pop", "category": "frozen", "variant": 4, "x": 321, "y": 482, "size": 160, "angle": 7, "blockedBy": ["candy2"]},
+    {"id": "toy5", "kind": "toy_car", "category": "toy", "variant": 2, "x": 444, "y": 849, "size": 150, "angle": -24, "blockedBy": ["other5", "stationery4"], "retro": "block_game"},
+    {"id": "toy4", "kind": "toy_car", "category": "toy", "variant": 5, "x": 270, "y": 779, "size": 138, "angle": 23, "blockedBy": ["drink4"], "retro": "spinning_top"},
+    {"id": "stationery4", "kind": "spiral_notebook", "category": "stationery", "variant": 2, "x": 434, "y": 780, "size": 156, "angle": 3, "blockedBy": ["drink4", "other5"], "retro": "phone_sharpener"},
+    {"id": "other5", "kind": "soap", "category": "other", "variant": 3, "x": 349, "y": 850, "size": 138, "angle": -64, "blockedBy": ["drink4"], "retro": "laundry_packet"},
+    {"id": "frozen3", "kind": "ice_pop", "category": "frozen", "variant": 3, "x": 278, "y": 663, "size": 155, "angle": -53, "blockedBy": ["toy2", "stationery2"], "retro": "bean_ice"},
+    {"id": "stationery1", "kind": "spiral_notebook", "category": "stationery", "variant": 2, "x": 152, "y": 509, "size": 154, "angle": -13, "blockedBy": []},
+    {"id": "stationery3", "kind": "spiral_notebook", "category": "stationery", "variant": 4, "x": 461, "y": 663, "size": 159, "angle": -31, "blockedBy": []},
+    {"id": "drink4", "kind": "soda_can", "category": "drink", "variant": 5, "x": 340, "y": 804, "size": 168, "angle": -45, "blockedBy": [], "retro": "almond_drink"},
+    {"id": "stationery2", "kind": "spiral_notebook", "category": "stationery", "variant": 3, "x": 224, "y": 618, "size": 143, "angle": -64, "blockedBy": ["toy2"]},
+    {"id": "candy2", "kind": "candy", "category": "candy", "variant": 3, "x": 399, "y": 500, "size": 143, "angle": -45, "blockedBy": []},
+    {"id": "frozen6", "kind": "ice_pop", "category": "frozen", "variant": 2, "x": 344, "y": 1031, "size": 151, "angle": 23, "blockedBy": [], "retro": "ice_cup"},
+    {"id": "toy2", "kind": "toy_car", "category": "toy", "variant": 0, "x": 205, "y": 652, "size": 150, "angle": -64, "blockedBy": []}
+  ],
+  "guide": ["stationery5", "drink7", "stationery7", "stationery1", "stationery3", "drink4", "other1", "drink3", "drink1", "drink2", "other5", "stationery4", "frozen6", "drink6", "toy7", "drink5", "toy6", "toy5", "toy4", "toy2", "stationery2", "snack7", "stationery6", "other6", "other3", "toy1", "toy8", "candy3", "frozen4", "toy3", "frozen5", "frozen2", "frozen7", "frozen3", "other2", "snack5", "other4", "candy5", "candy6", "candy4", "candy1", "candy2", "frozen1", "snack4", "snack1", "snack6", "snack3", "snack2"]
+}

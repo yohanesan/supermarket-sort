@@ -1,0 +1,54 @@
+{
+  "title": "童年小卖部",
+  "freeSlots": 5,
+  "extraSlots": 2,
+  "tutorial": "snack4",
+  "goals": [
+    {
+      "category": "snack",
+      "title": "包装零食",
+      "need": 4,
+      "next": [
+        {
+          "category": "stationery",
+          "title": "文具",
+          "need": 2
+        }
+      ]
+    },
+    {
+      "category": "drink",
+      "title": "饮料",
+      "need": 4,
+      "next": [
+        {
+          "category": "toy",
+          "title": "玩具",
+          "need": 2
+        }
+      ]
+    },
+    {
+      "category": "toy",
+      "title": "玩具",
+      "need": 2,
+      "locked": true,
+      "early": true
+    }
+  ],
+  "items": [
+    {"id": "drink1", "kind": "soda_can", "category": "drink", "variant": 3, "x": 254, "y": 683, "size": 170, "angle": 12, "blockedBy": ["notebook", "snack1"]},
+    {"id": "snack4", "kind": "chips", "category": "snack", "variant": 5, "x": 226, "y": 878, "size": 186, "angle": 17, "blockedBy": [], "retro": "crispy_noodles"},
+    {"id": "drink5", "kind": "soda_can", "category": "drink", "variant": 5, "x": 461, "y": 898, "size": 167, "angle": -24, "blockedBy": ["snack5"], "retro": "calcium_milk"},
+    {"id": "snack1", "kind": "chips", "category": "snack", "variant": 0, "x": 207, "y": 615, "size": 173, "angle": 17, "blockedBy": ["notebook"], "retro": "rice_cracker_senbei"},
+    {"id": "drink2", "kind": "soda_can", "category": "drink", "variant": 0, "x": 475, "y": 633, "size": 163, "angle": -21, "blockedBy": ["car"], "retro": "apple_juice"},
+    {"id": "snack3", "kind": "chips", "category": "snack", "variant": 1, "x": 352, "y": 750, "size": 174, "angle": -18, "blockedBy": [], "retro": "spicy_sticks"},
+    {"id": "snack5", "kind": "chips", "category": "snack", "variant": 3, "x": 498, "y": 813, "size": 183, "angle": 12, "blockedBy": [], "retro": "shrimp_sticks"},
+    {"id": "drink4", "kind": "soda_can", "category": "drink", "variant": 1, "x": 153, "y": 766, "size": 151, "angle": 21, "blockedBy": [], "retro": "bag_drink"},
+    {"id": "car2", "kind": "toy_car", "category": "toy", "variant": 3, "x": 559, "y": 951, "size": 139, "angle": 8, "blockedBy": [], "retro": "block_game"},
+    {"id": "notebook2", "kind": "spiral_notebook", "category": "stationery", "variant": 3, "x": 340, "y": 946, "size": 128, "angle": 12, "blockedBy": [], "retro": "phone_sharpener"},
+    {"id": "notebook", "kind": "spiral_notebook", "category": "stationery", "variant": 1, "x": 273, "y": 590, "size": 135, "angle": -17, "blockedBy": [], "retro": "pencil_case"},
+    {"id": "car", "kind": "toy_car", "category": "toy", "variant": 0, "x": 424, "y": 580, "size": 147, "angle": 6, "blockedBy": [], "retro": "windup_frog"}
+  ],
+  "guide": ["snack4", "snack3", "snack5", "drink5", "drink4", "notebook", "snack1", "drink1", "notebook2", "car", "drink2", "car2"]
+}

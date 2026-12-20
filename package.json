@@ -1,0 +1,14 @@
+{
+  "name": "supermarket-sort",
+  "version": "0.1.0",
+  "private": true,
+  "description": "超市整理 · 竖屏整理益智小游戏",
+  "creator": {
+    "version": "3.8.7"
+  },
+  "uuid": "619574de-e221-4886-af98-22bff46fd9be",
+  "scripts": {
+    "build:web": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build.ps1 web-mobile",
+    "build:douyin": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build.ps1 bytedance-mini-game"
+  }
+}
